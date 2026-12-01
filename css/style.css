@@ -197,6 +197,17 @@ principal.html * {
 
 }
 
+
+
+.game-board {
+     width: 70%;
+    height: 500px;
+    border-bottom: 15px solid #ae0505;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
 @media screen and (max-width: 600px) {
     body{
         font-size: 14px;
@@ -222,14 +233,4 @@ principal.html * {
         width:80%;
         margin: auto;
         
-}
-}
-
-.game-board {
-     width: 70%;
-    height: 500px;
-    border-bottom: 15px solid #ae0505;
-    margin: 0 auto;
-    position: relative;
-    overflow: hidden;
-}
+} }
