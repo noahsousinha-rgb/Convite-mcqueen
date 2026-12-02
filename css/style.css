@@ -161,6 +161,9 @@ textarea.text {
 }
 
 .proximo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     position: absolute;
     bottom: 42%;
     left: 75%;
@@ -170,10 +173,13 @@ textarea.text {
     font-family: "Press Start 2P", cursive;
     font-size: 95%;
     max-width: 900px;
+    height: auto;
+    margin: 0 auto;
     width: 5%;
     z-index: 999;
-    border-radius: 5px;
+    border-radius: 8px;
     cursor: pointer;
+
 }
 
 

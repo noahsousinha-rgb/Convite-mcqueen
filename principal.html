@@ -46,14 +46,19 @@ let falaAtual = 1;
 
 function proximaFala() {
 
-    document.getElementById("fala" + falaAtual).style.display = "none";
+    if (falaAtual < 4) {
+        document.getElementById("fala" + falaAtual).style.display = "none";
 
-    falaAtual++;
+        falaAtual++;
 
-    if (falaAtual <= 4) {
         document.getElementById("fala" + falaAtual).style.display = "block";
+    } else {
+        document.getElementById("btnProximo").style.display = "none";
     }
+
 }
+   
+
 </script>
 <button onclick="proximaFala()"
  button class="proximo">

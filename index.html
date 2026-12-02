@@ -20,17 +20,24 @@
 
         </div>
         <audio id="musica">
-            <source src="/musica/trilha.mp3" type="audio/mpeg">
+         <source src="/musica/trilha.mp3" type="audio/mpeg">
         </audio>
-       <button class="star-button" 
-       <button onclick="window.location.href='fase1.html'">
-          START 
-       </button>
-       <script>
-        function onclick() {
-            let musica = document.getElementById("musica");
-            musica.play();
+
+        <button class="start-button" onclick="iniciarJogo()">
+         START
+        </button>
+
+        <script>
+         function iniciarJogo() {
+        let musica = document.getElementById("musica");
+
+        musica.play();
+
+        setTimeout(() => {
+          window.location.href = "fase1.html";
+         }, 500);
         }
+      </script>
        </script>
 
 
