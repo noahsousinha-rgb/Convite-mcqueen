@@ -262,12 +262,12 @@ textarea.text {
         transform: translateX(-50%);
     
 
-        width: 50%;
+        width: 20%;
         max-width: 900px;
 
         min-height: 150px;
 
-        font-family: "Press Start 2P", cursive;
+        font-family: "Press Start 2P";
         font-size: 12px; /* menor para caber no celular */
 
         z-index: 999;
