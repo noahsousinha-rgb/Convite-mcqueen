@@ -160,6 +160,21 @@ textarea.text {
 
 }
 
+textarea.text {
+        position: absolute;
+        bottom: 45%;
+        left: 48%;
+        transform: translateX(-50%);
+
+        width: 90%;
+        max-width: 350px;
+
+        height: 50px;
+
+        font-size: 12px;
+    }
+
+
 .proximo {
     display: flex;
     justify-content: center;
@@ -219,13 +234,13 @@ textarea.text {
 
     .disney {
         width: 20%;
-        bottom: 120px;
+        bottom: 110px;
     }
 
     .convidado {
         width: 120px;
         top: 10px;
-        left: 10px;
+        left: 9px;
     }
 
     .convidado-text {
@@ -234,7 +249,7 @@ textarea.text {
         left: 50%;
         transform: translateX(-50%);
 
-        width: 90%;
+        width: 50%;
         max-width: 900px;
 
         min-height: 150px;
@@ -247,10 +262,11 @@ textarea.text {
         box-sizing: border-box;
     }
 
-    .star-button {
+    .start-button {
         width: 200px;
         font-size: 12px;
         left: 50%;
+        bottom:30%;
     }
 
    .proximo {
@@ -259,7 +275,7 @@ textarea.text {
     align-items: center;
 
     position: absolute;
-    bottom: 42%;
+    bottom: 30%;
     left: 75%;
     transform: translateX(-50%);
 
