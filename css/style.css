@@ -43,9 +43,9 @@ img, video, iframe {
 .title-image {
     top: 10px;
     position: absolute;
-    left: 50%;
+    left: 35%;
     transform: translateX(-50%);
-    width: 50%;
+    width: 90%;
     max-width: 100%;
     height: auto;
 }
@@ -53,10 +53,10 @@ img, video, iframe {
 
 .anthony-pixel {
     position: absolute;
-    bottom: 20%;
-    width: 40%;
+    bottom: 0%;
+    width: 65%;
     max-width: 100%;
-    right:7%;
+    left:50%;
     overflow: hidden;
     z-index: 999;
 }
@@ -64,8 +64,8 @@ img, video, iframe {
 
 .star-button {
     position: absolute;
-    bottom: 40%;
-    left: 50%;
+    bottom: 48%;
+    left: 39%;
     transform: translateX(-50%);
 
     padding: 10px 20px;
@@ -88,7 +88,7 @@ img, video, iframe {
 
 textarea.text {
     position: absolute;
-    bottom: 350px;
+    bottom: 45%;
     left: 48%;
     transform: translateX(-50%);
     font-family: "Press Start 2P", cursive;
@@ -102,10 +102,10 @@ textarea.text {
 }
 .mcqueen {
     position: absolute;
-    bottom: 350px;
-    left: 53%;
+    bottom: 47%;
+    left: 55%;
     transform: translateX(-50%);
-    width: 36px;
+    width: 2%;
     max-width: 100%;
     height: auto;
     z-index: 999;
@@ -119,8 +119,8 @@ textarea.text {
 
 .convidado {
     position: absolute;
-    bottom: 20px;
-    left: 20px;
+    bottom: 79%;
+    left: 10%;
     transform: translateX(-50%);
     max-width: 100%;
     width: 30%;
@@ -131,7 +131,7 @@ textarea.text {
 }
 .convidado-text {
     position: absolute;
-    bottom: 150px;
+    bottom: 10%;
     left: 50%;
     transform: translateX(-50%);
 
@@ -141,7 +141,7 @@ textarea.text {
     height: auto;
     min-height: 150px;
     font-family: "Press Start 2P", cursive;
-    font-size: 14px;
+    font-size: 18px;
     z-index: 999;
     resize: none;
     box-sizing: border-box;
@@ -150,7 +150,7 @@ textarea.text {
 .disney {
     position: absolute;
     bottom: 50px;
-    left: 50%;
+    left: 60%;
     transform: translateX(-50%);
     width: 60%;
     max-width: 400px;
@@ -159,6 +159,26 @@ textarea.text {
     transform:scalex(-1)
 
 }
+
+.proximo {
+    position: absolute;
+    bottom: 42%;
+    left: 75%;
+    transform: translateX(-50%);
+
+    padding: 10px 20px;
+    font-family: "Press Start 2P", cursive;
+    font-size: 95%;
+    max-width: 900px;
+    width: 5%;
+    z-index: 999;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+
 
 
 
