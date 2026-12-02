@@ -18,6 +18,22 @@
             <img src="./images/anthonypixel.png" alt="Anthony Pixel" class="anthony-pixel">
 
         
+         <script>
+        async function bloquearPaisagem() {
+        if (screen.orientation && screen.orientation.lock) {
+        try {
+            await screen.orientation.lock("landscape");
+        } catch (e) {
+            console.log("Não foi possível bloquear a orientação.");
+        }
+    }
+}
+
+document.addEventListener("click", bloquearPaisagem, { once: true });
+</script>
+
+document.addEventListener("click", bloquearPaisagem, { once: true });
+</script>
         </div>
         
         <audio id="musica">
@@ -40,5 +56,6 @@
          }, 500);
         }
         </script>
+    </body>
        
 

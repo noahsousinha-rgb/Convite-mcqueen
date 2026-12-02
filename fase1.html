@@ -31,6 +31,20 @@
     
         </div>
 
+        <script>
+        async function bloquearPaisagem() {
+        if (screen.orientation && screen.orientation.lock) {
+        try {
+            await screen.orientation.lock("landscape");
+        } catch (e) {
+            console.log("Não foi possível bloquear a orientação.");
+        }
+    }
+}
+
+document.addEventListener("click", bloquearPaisagem, { once: true });
+</script>
+
         <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
