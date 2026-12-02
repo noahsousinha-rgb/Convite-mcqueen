@@ -32,7 +32,7 @@ html, body {
 .game-board {
     max-width: 100%;
      width: 70%;
-    height: 500px;
+    height: auto;
     border-bottom: 15px solid #ae0505;
     margin: 0 auto;
     position: relative;
@@ -44,9 +44,9 @@ html, body {
 .title-image {
     position: absolute;
     top: 10px;
-    right: 0;
+    left: 39%;
     transform: translateX(-50%);
-    width: 800px;
+    width: 50%;
     max-width: 100%;
     height: auto;
 }
@@ -54,8 +54,8 @@ html, body {
 
 .anthony-pixel {
     position: absolute;
-    bottom: 144px;
-    width: 600px;
+    bottom: 20%;
+    width: 40%;
     max-width: 100%;
     right:7%;
     overflow: hidden;
@@ -65,12 +65,12 @@ html, body {
 
 .star-button {
     position: absolute;
-    bottom: 200px;
-    left: 42%;
+    bottom: 30%;
+    left: 39%;
     transform: translateX(-50%);
     padding: 10px 20px;
     font-family: "Press Start 2P", cursive;
-    font-size: 20px;
+    font-size: 95%;
     background-color: #f10303;
     color: rgb(255, 255, 255);
     border: 4px solid #852121;
